@@ -1,0 +1,10 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: pvui
+Description: Clean-room C/C++ progress tracking and UI integration SDK
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lpvui @PVU_PC_LIBS@
+Cflags: -I${includedir}

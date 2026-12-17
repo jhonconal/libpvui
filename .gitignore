@@ -1,0 +1,59 @@
+# Build & output directories
+build/
+build-*/
+out/
+output/
+Testing/
+
+# CMake / Ninja / Make generated artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+install_manifest.txt
+pvuiConfig.cmake
+pvuiConfigVersion.cmake
+pvuiTargets.cmake
+pvui.pc
+
+# C/C++ compiled objects & binaries
+*.o
+*.obj
+*.d
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exe
+*.out
+*.pdb
+
+# Qt generated files
+*_autogen/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.user
+*.pro.user*
+
+# Editor, OS & temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/
+.cache/
+/core
+core.[0-9]*
+*.core
